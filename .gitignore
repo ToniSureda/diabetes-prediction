@@ -1,0 +1,9 @@
+# Ignorar archivos temporales de Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ignorar carpetas de entornos virtuales
+venv/
+env/
+.env
